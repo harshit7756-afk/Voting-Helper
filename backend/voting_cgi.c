@@ -484,7 +484,7 @@ static void print_header_and_nav(LangCode lang, const char *page_title, const ch
               "ವೋಟಿಂಗ್ ಹೆಲ್ಪರ್ – ಪ್ರತಿಯೊಬ್ಬ ಭಾರತೀಯ ನಾಗರಿಕರಿಗೂ ಸುಲಭ ಮತದಾನ"));
     fputs("    </div>\n", stdout);
 
-    /* Right: Tricolour Flag + Language Switcher */
+    /* Right: Tricolour Flag */
     fputs("    <div class=\"header-right\">\n"
           "      <svg class=\"indian-flag\" viewBox=\"0 0 90 60\" role=\"img\" aria-label=\"National Flag of India\">\n"
           "        <rect width=\"90\" height=\"20\" y=\"0\" fill=\"#FF9933\"/>\n"
@@ -493,13 +493,6 @@ static void print_header_and_nav(LangCode lang, const char *page_title, const ch
           "        <circle cx=\"45\" cy=\"30\" r=\"7.5\" fill=\"none\" stroke=\"#000080\" stroke-width=\"1.4\"/>\n"
           "        <circle cx=\"45\" cy=\"30\" r=\"1.5\" fill=\"#000080\"/>\n"
           "      </svg>\n"
-          "      <div class=\"lang-switcher\" role=\"group\" aria-label=\"Language selector\">\n"
-          "        <button type=\"button\" class=\"lang-btn\" data-set-lang=\"en\">English</button>\n"
-          "        <span aria-hidden=\"true\">|</span>\n"
-          "        <button type=\"button\" class=\"lang-btn\" data-set-lang=\"hi\">हिन्दी</button>\n"
-          "        <span aria-hidden=\"true\">|</span>\n"
-          "        <button type=\"button\" class=\"lang-btn\" data-set-lang=\"kn\">ಕನ್ನಡ</button>\n"
-          "      </div>\n"
           "    </div>\n", stdout);
     fputs("  </div>\n", stdout);
 
@@ -513,7 +506,15 @@ static void print_header_and_nav(LangCode lang, const char *page_title, const ch
     printf("        <li><a href=\"/accessibility.html\" data-i18n=\"nav_access\">%s</a></li>\n", tr(lang, "Accessibility Features", "सुलभता सुविधाएँ", "ಸೌಲಭ್ಯ ವೈಶಿಷ್ಟ್ಯಗಳು"));
     printf("        <li><a href=\"/faqs.html\" data-i18n=\"nav_faqs\">%s</a></li>\n", tr(lang, "FAQs", "सामान्य प्रश्न", "ಪ್ರಶ್ನೋತ್ತರಗಳು"));
     printf("        <li><a href=\"/contact.html\" data-i18n=\"nav_contact\">%s</a></li>\n", tr(lang, "Help & Contact", "सहायता एवं संपर्क", "ಸಹಾಯ ಮತ್ತು ಸಂಪರ್ಕ"));
-    fputs("      </ul>\n    </div>\n  </nav>\n", stdout);
+    fputs("      </ul>\n"
+          "      <div class=\"lang-switcher\" role=\"group\" aria-label=\"Language selector\">\n"
+          "        <button type=\"button\" class=\"lang-btn\" data-set-lang=\"en\">English</button>\n"
+          "        <span aria-hidden=\"true\">|</span>\n"
+          "        <button type=\"button\" class=\"lang-btn\" data-set-lang=\"hi\">हिन्दी</button>\n"
+          "        <span aria-hidden=\"true\">|</span>\n"
+          "        <button type=\"button\" class=\"lang-btn\" data-set-lang=\"kn\">ಕನ್ನಡ</button>\n"
+          "      </div>\n"
+          "    </div>\n  </nav>\n", stdout);
 
     /* Accessibility toolbar */
     fputs("  <div class=\"a11y-toolbar\" role=\"region\" aria-label=\"Accessibility tools\">\n"
