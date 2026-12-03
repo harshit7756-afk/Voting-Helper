@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Accessibility Features | Voting Helper</title>
+    <meta name="description" content="Explore how Voting Helper adapts automatically for visual, low vision, locomotor, hearing, cognitive, speech, and multiple disabilities." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Kannada:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body data-page="accessibility">
+    <a href="#main-content" class="skip-link" data-i18n="skip_to_content">Skip to main content</a>
+    <div class="tricolour-bar" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container top-strip">
+        <div class="emblem-wrap">
+          <img
+            src="/assets/aistudio/image_b5590c39.png"
+            alt="State Emblem of India"
+            class="ashoka-emblem"
+          />
+        </div>
+        <div class="header-title-wrap">
+          <h1 class="site-title" data-i18n="site_header_title">Voting Helper – Accessible Voting for Every Indian Citizen</h1>
+        </div>
+        <div class="header-right">
+          <svg class="indian-flag" viewBox="0 0 90 60" role="img" aria-label="National Flag of India">
+            <rect width="90" height="20" y="0" fill="#FF9933" />
+            <rect width="90" height="20" y="20" fill="#FFFFFF" />
+            <rect width="90" height="20" y="40" fill="#138808" />
+            <circle cx="45" cy="30" r="7.5" fill="none" stroke="#000080" stroke-width="1.4" />
+            <circle cx="45" cy="30" r="1.5" fill="#000080" />
+          </svg>
+          <div class="lang-switcher" role="group" aria-label="Language selector">
+            <button type="button" class="lang-btn active-lang" data-set-lang="en">English</button>
+            <span aria-hidden="true">|</span>
+            <button type="button" class="lang-btn" data-set-lang="hi">हिन्दी</button>
+            <span aria-hidden="true">|</span>
+            <button type="button" class="lang-btn" data-set-lang="kn">ಕನ್ನಡ</button>
+          </div>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <div class="container nav-inner">
+          <ul class="nav-list">
+            <li><a href="/index.html" data-i18n="nav_home">Home</a></li>
+            <li><a href="/how-it-works.html" data-i18n="nav_how">How It Works</a></li>
+            <li><a href="/vote.html" data-i18n="nav_vote">Vote Now</a></li>
+            <li><a href="/accessibility.html" class="active" aria-current="page" data-i18n="nav_access">Accessibility Features</a></li>
+            <li><a href="/faqs.html" data-i18n="nav_faqs">FAQs</a></li>
+            <li><a href="/contact.html" data-i18n="nav_contact">Help &amp; Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="a11y-toolbar" role="region" aria-label="Accessibility tools">
+        <div class="container a11y-inner">
+          <span class="a11y-label" data-i18n="a11y_tools">Accessibility Tools:</span>
+          <div class="a11y-controls">
+            <button type="button" id="btn-font-dec" class="tool-btn" aria-label="Decrease text size">A-</button>
+            <button type="button" id="btn-font-reset" class="tool-btn" aria-label="Reset text size">A</button>
+            <button type="button" id="btn-font-inc" class="tool-btn" aria-label="Increase text size">A+</button>
+            <button type="button" id="btn-contrast" class="tool-btn" aria-pressed="false" data-i18n="btn_contrast">High Contrast</button>
+            <button type="button" id="btn-read-aloud" class="tool-btn tool-btn-primary" aria-pressed="false" data-i18n="btn_read_aloud">Read Aloud</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="container page-main">
+      <section class="section-header">
+        <h2 data-i18n="acc_page_title">Automatic Accessibility Features</h2>
+        <p data-i18n="acc_page_sub">Every ballot automatically adapts to the disability category linked to your UDID — no manual setup required.</p>
+      </section>
+
+      <div class="card-grid-2">
+        <article class="editorial-card">
+          <div class="editorial-card-media">
+            <img src="/images/feature-visual.jpg" alt="Audio-guided high-contrast polling support" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="photo-slot-fallback" style="display:none;">
+              <svg viewBox="0 0 180 120" aria-hidden="true">
+                <rect width="180" height="120" rx="8" fill="#0A0A0A" />
+                <polygon points="48,46 68,46 88,30 88,90 68,74 48,74" fill="#FFE600" />
+                <path d="M102 44 C112 52,112 68,102 76" stroke="#FFE600" stroke-width="5" fill="none" stroke-linecap="round" />
+                <path d="M116 34 C132 48,132 72,116 86" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+          <div class="editorial-card-body">
+            <h3 data-i18n="acc_a_title">A. Visual Impairment &amp; Blindness</h3>
+            <p data-i18n="acc_a_desc">Starts automatic voice read-aloud of welcome guidance, every candidate, party, and NOTA in your chosen language. Includes full keyboard control (1–6 to select, Enter to confirm, R to repeat, B to go back, Space to pause) and black-and-yellow high contrast.</p>
+          </div>
+        </article>
+
+        <article class="editorial-card">
+          <div class="editorial-card-media">
+            <img src="/images/feature-low-vision.jpg" alt="Enlarged bold text and symbols for low vision voters" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="photo-slot-fallback" style="display:none;">
+              <svg viewBox="0 0 180 120" aria-hidden="true">
+                <rect width="180" height="120" rx="8" fill="#0F172A" />
+                <circle cx="82" cy="56" r="24" fill="none" stroke="#FFE600" stroke-width="6" />
+                <line x1="100" y1="74" x2="122" y2="96" stroke="#FFE600" stroke-width="7" stroke-linecap="round" />
+                <text x="82" y="64" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">Aa</text>
+              </svg>
+            </div>
+          </div>
+          <div class="editorial-card-body">
+            <h3 data-i18n="acc_b_title">B. Low Vision</h3>
+            <p data-i18n="acc_b_desc">Activates extra-large bold typography, enlarged candidate portraits and party symbols, high-contrast surfaces by default, and optional or automatic audio readout.</p>
+          </div>
+        </article>
+
+        <article class="editorial-card">
+          <div class="editorial-card-media">
+            <img src="/images/feature-locomotor.jpg" alt="Large wide-spaced ballot buttons for locomotor accessibility" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="photo-slot-fallback" style="display:none;">
+              <svg viewBox="0 0 180 120" aria-hidden="true">
+                <rect x="25" y="24" width="130" height="30" rx="6" fill="#0B3B8C" />
+                <rect x="25" y="68" width="130" height="30" rx="6" fill="#116B2D" />
+              </svg>
+            </div>
+          </div>
+          <div class="editorial-card-body">
+            <h3 data-i18n="acc_c_title">C. Locomotor Disability / Limited Hand Movement</h3>
+            <p data-i18n="acc_c_desc">Renders extra-large candidate cards and confirmation buttons with wide spacing to prevent accidental taps, clean Tab and Enter switch navigation, zero dwell-time requirements, and a Listen button on each card.</p>
+          </div>
+        </article>
+
+        <article class="editorial-card">
+          <div class="editorial-card-media">
+            <img src="/images/feature-hearing.jpg" alt="Visual progress bar and sign-language guide for deaf voters" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="photo-slot-fallback" style="display:none;">
+              <svg viewBox="0 0 180 120" aria-hidden="true">
+                <rect x="20" y="45" width="30" height="30" rx="4" fill="#116B2D" />
+                <rect x="58" y="45" width="30" height="30" rx="4" fill="#0B3B8C" />
+                <rect x="96" y="45" width="30" height="30" rx="4" fill="#CBD5E1" />
+                <rect x="134" y="45" width="30" height="30" rx="4" fill="#CBD5E1" />
+              </svg>
+            </div>
+          </div>
+          <div class="editorial-card-body">
+            <h3 data-i18n="acc_d_title">D. Hearing Impairment / Deaf</h3>
+            <p data-i18n="acc_d_desc">Zero reliance on audio. Displays large on-screen instructions, a visual Step 1 to 4 progress bar, sign-language gesture icons, and visual colour-flash notifications on selection.</p>
+          </div>
+        </article>
+
+        <article class="editorial-card">
+          <div class="editorial-card-media">
+            <img src="/images/feature-cognitive.jpg" alt="Calm one-card-at-a-time voting interface" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="photo-slot-fallback" style="display:none;">
+              <svg viewBox="0 0 180 120" aria-hidden="true">
+                <rect width="180" height="120" rx="8" fill="#E3F1EC" />
+                <rect x="46" y="20" width="88" height="80" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-width="3" />
+                <circle cx="90" cy="48" r="14" fill="#0F766E" />
+                <rect x="66" y="72" width="48" height="12" rx="4" fill="#0F766E" />
+              </svg>
+            </div>
+          </div>
+          <div class="editorial-card-body">
+            <h3 data-i18n="acc_e_title">E. Cognitive / Intellectual Disability / Autism</h3>
+            <p data-i18n="acc_e_desc">Switches to a calm soft blue-and-green colour palette, short plain-language sentences, one candidate card at a time with Choose and Next buttons, optional Listen audio, and a Need Help official call button.</p>
+          </div>
+        </article>
+
+        <article class="editorial-card">
+          <div class="editorial-card-media">
+            <img src="/images/feature-speech.jpg" alt="Zero-speech icon and tap voting interface" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="photo-slot-fallback" style="display:none;">
+              <svg viewBox="0 0 180 120" aria-hidden="true">
+                <rect x="40" y="24" width="100" height="72" rx="10" fill="#EFF4FA" stroke="#0B3B8C" stroke-width="3" />
+                <path d="M68 60 L84 74 L114 44" fill="none" stroke="#116B2D" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+          </div>
+          <div class="editorial-card-body">
+            <h3 data-i18n="acc_f_title">F. Speech Impairment</h3>
+            <p data-i18n="acc_f_desc">Requires zero speaking or voice commands at any step. Voting works entirely through clear icons, readable labels, and one-tap or keyboard selection.</p>
+          </div>
+        </article>
+      </div>
+
+      <section class="card-panel" style="margin-top: 1.75rem;">
+        <h3 data-i18n="acc_g_title">G. Multiple Disabilities</h3>
+        <p data-i18n="acc_g_desc">Automatically combines adaptations when more than one disability is listed — for example, combining automatic audio and keyboard shortcuts with extra-large wide-spaced buttons.</p>
+        <div class="form-actions" style="margin-top: 1.25rem;">
+          <a href="/vote.html" class="btn btn-primary btn-large" data-i18n="hero_cta_vote">Vote Now</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-motto" data-i18n="footer_motto">Every citizen. Every vote. Every time.</p>
+        <div class="footer-links">
+          <a href="/index.html" data-i18n="nav_home">Home</a>
+          <a href="/how-it-works.html" data-i18n="nav_how">How It Works</a>
+          <a href="/vote.html" data-i18n="nav_vote">Vote Now</a>
+          <a href="/accessibility.html" data-i18n="nav_access">Accessibility Features</a>
+          <a href="/faqs.html" data-i18n="nav_faqs">FAQs</a>
+          <a href="/contact.html" data-i18n="nav_contact">Help &amp; Contact</a>
+        </div>
+        <p class="footer-helpline" data-i18n="footer_helpline">National Voter Helpline: 1950 (Toll-Free)</p>
+        <p class="footer-note" data-i18n="footer_fictional">All candidates and parties shown are fictional.</p>
+      </div>
+    </footer>
+
+    <script src="/js/app.js"></script>
+  </body>
+</html>

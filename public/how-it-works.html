@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>How It Works | Voting Helper</title>
+    <meta name="description" content="Learn how accessible voting works in four simple steps using your 18-character UDID." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Kannada:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body data-page="how">
+    <a href="#main-content" class="skip-link" data-i18n="skip_to_content">Skip to main content</a>
+    <div class="tricolour-bar" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container top-strip">
+        <div class="emblem-wrap">
+          <img
+            src="/assets/aistudio/image_b5590c39.png"
+            alt="State Emblem of India"
+            class="ashoka-emblem"
+          />
+        </div>
+        <div class="header-title-wrap">
+          <h1 class="site-title" data-i18n="site_header_title">Voting Helper – Accessible Voting for Every Indian Citizen</h1>
+        </div>
+        <div class="header-right">
+          <svg class="indian-flag" viewBox="0 0 90 60" role="img" aria-label="National Flag of India">
+            <rect width="90" height="20" y="0" fill="#FF9933" />
+            <rect width="90" height="20" y="20" fill="#FFFFFF" />
+            <rect width="90" height="20" y="40" fill="#138808" />
+            <circle cx="45" cy="30" r="7.5" fill="none" stroke="#000080" stroke-width="1.4" />
+            <circle cx="45" cy="30" r="1.5" fill="#000080" />
+          </svg>
+          <div class="lang-switcher" role="group" aria-label="Language selector">
+            <button type="button" class="lang-btn active-lang" data-set-lang="en">English</button>
+            <span aria-hidden="true">|</span>
+            <button type="button" class="lang-btn" data-set-lang="hi">हिन्दी</button>
+            <span aria-hidden="true">|</span>
+            <button type="button" class="lang-btn" data-set-lang="kn">ಕನ್ನಡ</button>
+          </div>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <div class="container nav-inner">
+          <ul class="nav-list">
+            <li><a href="/index.html" data-i18n="nav_home">Home</a></li>
+            <li><a href="/how-it-works.html" class="active" aria-current="page" data-i18n="nav_how">How It Works</a></li>
+            <li><a href="/vote.html" data-i18n="nav_vote">Vote Now</a></li>
+            <li><a href="/accessibility.html" data-i18n="nav_access">Accessibility Features</a></li>
+            <li><a href="/faqs.html" data-i18n="nav_faqs">FAQs</a></li>
+            <li><a href="/contact.html" data-i18n="nav_contact">Help &amp; Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="a11y-toolbar" role="region" aria-label="Accessibility tools">
+        <div class="container a11y-inner">
+          <span class="a11y-label" data-i18n="a11y_tools">Accessibility Tools:</span>
+          <div class="a11y-controls">
+            <button type="button" id="btn-font-dec" class="tool-btn" aria-label="Decrease text size">A-</button>
+            <button type="button" id="btn-font-reset" class="tool-btn" aria-label="Reset text size">A</button>
+            <button type="button" id="btn-font-inc" class="tool-btn" aria-label="Increase text size">A+</button>
+            <button type="button" id="btn-contrast" class="tool-btn" aria-pressed="false" data-i18n="btn_contrast">High Contrast</button>
+            <button type="button" id="btn-read-aloud" class="tool-btn tool-btn-primary" aria-pressed="false" data-i18n="btn_read_aloud">Read Aloud</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="container page-main">
+      <section class="section-header">
+        <h2 data-i18n="how_page_title">How Accessible Voting Works</h2>
+        <p data-i18n="how_page_sub">A clear, guided four-step journey from UDID verification to your secret ballot receipt.</p>
+      </section>
+
+      <div class="card-grid-2">
+        <article class="card-panel">
+          <span class="step-num">1</span>
+          <h3 data-i18n="how_detail1_title">Step 1: Verify Your 18-Character UDID</h3>
+          <p data-i18n="how_detail1_desc">Enter your official Unique Disability ID on the Vote Now page. Our verification registry checks that your ID is active, eligible for this election, and has not already been used to cast a vote.</p>
+        </article>
+
+        <article class="card-panel">
+          <span class="step-num">2</span>
+          <h3 data-i18n="how_detail2_title">Step 2: Instant Ballot Adaptation</h3>
+          <p data-i18n="how_detail2_desc">You never have to search through complicated settings menus. As soon as your UDID is verified, the ballot automatically turns on the exact visual, audio, spacing, or simplified layout matching your profile.</p>
+        </article>
+
+        <article class="card-panel">
+          <span class="step-num">3</span>
+          <h3 data-i18n="how_detail3_title">Step 3: Private Candidate Selection</h3>
+          <p data-i18n="how_detail3_desc">Review all five constituency candidates and the NOTA (None of the Above) option. Each entry clearly shows the candidate portrait, party name, and official symbol.</p>
+        </article>
+
+        <article class="card-panel">
+          <span class="step-num">4</span>
+          <h3 data-i18n="how_detail4_title">Step 4: Two-Step Review &amp; Secret Receipt</h3>
+          <p data-i18n="how_detail4_desc">Before your vote is recorded, you review your chosen candidate and press Confirm. You receive a random confirmation receipt number that is never linked to your vote.</p>
+        </article>
+      </div>
+
+      <div class="form-actions">
+        <a href="/vote.html" class="btn btn-primary btn-xl" data-i18n="hero_cta_vote">Vote Now</a>
+        <a href="/accessibility.html" class="btn btn-secondary btn-xl" data-i18n="nav_access">Accessibility Features</a>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-motto" data-i18n="footer_motto">Every citizen. Every vote. Every time.</p>
+        <div class="footer-links">
+          <a href="/index.html" data-i18n="nav_home">Home</a>
+          <a href="/how-it-works.html" data-i18n="nav_how">How It Works</a>
+          <a href="/vote.html" data-i18n="nav_vote">Vote Now</a>
+          <a href="/accessibility.html" data-i18n="nav_access">Accessibility Features</a>
+          <a href="/faqs.html" data-i18n="nav_faqs">FAQs</a>
+          <a href="/contact.html" data-i18n="nav_contact">Help &amp; Contact</a>
+        </div>
+        <p class="footer-helpline" data-i18n="footer_helpline">National Voter Helpline: 1950 (Toll-Free)</p>
+        <p class="footer-note" data-i18n="footer_fictional">All candidates and parties shown are fictional.</p>
+      </div>
+    </footer>
+
+    <script src="/js/app.js"></script>
+  </body>
+</html>

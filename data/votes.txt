@@ -1,0 +1,1 @@
+# Anonymous Vote Ledger (Choice ID | UTC Timestamp) - Never linked to voter identity or receipt number

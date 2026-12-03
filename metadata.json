@@ -1,0 +1,6 @@
+{
+  "name": "Voting Helper",
+  "description": "Accessible Indian general-election voting portal for citizens with disabilities, supporting English, Hindi, and Kannada with automatic ballot adaptation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Help &amp; Contact | Voting Helper</title>
+    <meta name="description" content="Contact our accessible voting support desk or call the 24x7 toll-free voter helpline 1950." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Kannada:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body data-page="contact">
+    <a href="#main-content" class="skip-link" data-i18n="skip_to_content">Skip to main content</a>
+    <div class="tricolour-bar" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container top-strip">
+        <div class="emblem-wrap">
+          <img
+            src="/assets/aistudio/image_b5590c39.png"
+            alt="State Emblem of India"
+            class="ashoka-emblem"
+          />
+        </div>
+        <div class="header-title-wrap">
+          <h1 class="site-title" data-i18n="site_header_title">Voting Helper – Accessible Voting for Every Indian Citizen</h1>
+        </div>
+        <div class="header-right">
+          <svg class="indian-flag" viewBox="0 0 90 60" role="img" aria-label="National Flag of India">
+            <rect width="90" height="20" y="0" fill="#FF9933" />
+            <rect width="90" height="20" y="20" fill="#FFFFFF" />
+            <rect width="90" height="20" y="40" fill="#138808" />
+            <circle cx="45" cy="30" r="7.5" fill="none" stroke="#000080" stroke-width="1.4" />
+            <circle cx="45" cy="30" r="1.5" fill="#000080" />
+          </svg>
+          <div class="lang-switcher" role="group" aria-label="Language selector">
+            <button type="button" class="lang-btn active-lang" data-set-lang="en">English</button>
+            <span aria-hidden="true">|</span>
+            <button type="button" class="lang-btn" data-set-lang="hi">हिन्दी</button>
+            <span aria-hidden="true">|</span>
+            <button type="button" class="lang-btn" data-set-lang="kn">ಕನ್ನಡ</button>
+          </div>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <div class="container nav-inner">
+          <ul class="nav-list">
+            <li><a href="/index.html" data-i18n="nav_home">Home</a></li>
+            <li><a href="/how-it-works.html" data-i18n="nav_how">How It Works</a></li>
+            <li><a href="/vote.html" data-i18n="nav_vote">Vote Now</a></li>
+            <li><a href="/accessibility.html" data-i18n="nav_access">Accessibility Features</a></li>
+            <li><a href="/faqs.html" data-i18n="nav_faqs">FAQs</a></li>
+            <li><a href="/contact.html" class="active" aria-current="page" data-i18n="nav_contact">Help &amp; Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="a11y-toolbar" role="region" aria-label="Accessibility tools">
+        <div class="container a11y-inner">
+          <span class="a11y-label" data-i18n="a11y_tools">Accessibility Tools:</span>
+          <div class="a11y-controls">
+            <button type="button" id="btn-font-dec" class="tool-btn" aria-label="Decrease text size">A-</button>
+            <button type="button" id="btn-font-reset" class="tool-btn" aria-label="Reset text size">A</button>
+            <button type="button" id="btn-font-inc" class="tool-btn" aria-label="Increase text size">A+</button>
+            <button type="button" id="btn-contrast" class="tool-btn" aria-pressed="false" data-i18n="btn_contrast">High Contrast</button>
+            <button type="button" id="btn-read-aloud" class="tool-btn tool-btn-primary" aria-pressed="false" data-i18n="btn_read_aloud">Read Aloud</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="container page-main">
+      <section class="section-header">
+        <h2 data-i18n="contact_title">Help &amp; Contact</h2>
+        <p data-i18n="contact_sub">Reach our accessible voting support desk for UDID assistance, polling booth arrangements, or official helpline guidance.</p>
+      </section>
+
+      <div class="verify-layout">
+        <section class="card-panel" aria-labelledby="contact-form-heading">
+          <h3 id="contact-form-heading" data-i18n="contact_form_title">Send an Assistance Request</h3>
+          <form id="contactForm" class="verify-form">
+            <label for="contact-name" class="form-label" data-i18n="contact_name_label">Your Full Name</label>
+            <input id="contact-name" name="name" type="text" required class="form-input" />
+
+            <label for="contact-udid" class="form-label" data-i18n="contact_udid_label">UDID Number (Optional, 18 characters)</label>
+            <input id="contact-udid" name="udid" type="text" maxlength="18" class="form-input" />
+
+            <label for="contact-topic" class="form-label" data-i18n="contact_topic_label">How can we help?</label>
+            <select id="contact-topic" name="topic" class="form-select">
+              <option value="udid" data-i18n="contact_topic_1">UDID verification or eligibility question</option>
+              <option value="booth" data-i18n="contact_topic_2">Accessibility equipment or booth assistance</option>
+              <option value="language" data-i18n="contact_topic_3">Language or audio guidance feedback</option>
+            </select>
+
+            <label for="contact-message" class="form-label" data-i18n="contact_msg_label">Message</label>
+            <textarea id="contact-message" name="message" rows="4" required class="form-textarea"></textarea>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-large" data-i18n="btn_send_request">Submit Request</button>
+            </div>
+
+            <div id="contact-feedback" class="contact-success" role="status" aria-live="polite" hidden></div>
+          </form>
+        </section>
+
+        <aside class="card-panel" aria-labelledby="helpline-heading">
+          <h3 id="helpline-heading" data-i18n="contact_helpline_title">24x7 Accessible Voter Helpline</h3>
+          <dl class="rights-list" style="grid-template-columns: 1fr;">
+            <div>
+              <dt><strong data-i18n="contact_phone_label">Toll-Free Helpline:</strong></dt>
+              <dd style="margin:0;" data-i18n="contact_phone_val">1950 (All India, accessible support desk)</dd>
+            </div>
+            <div>
+              <dt><strong data-i18n="contact_hours_label">Support Hours:</strong></dt>
+              <dd style="margin:0;" data-i18n="contact_hours_val">Daily, 7:00 AM – 10:00 PM IST (24 hours on polling days)</dd>
+            </div>
+            <div>
+              <dt><strong data-i18n="contact_email_label">Official Assistance Desk:</strong></dt>
+              <dd style="margin:0;" data-i18n="contact_email_val">accessible-help@votinghelper.gov.in</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-motto" data-i18n="footer_motto">Every citizen. Every vote. Every time.</p>
+        <div class="footer-links">
+          <a href="/index.html" data-i18n="nav_home">Home</a>
+          <a href="/how-it-works.html" data-i18n="nav_how">How It Works</a>
+          <a href="/vote.html" data-i18n="nav_vote">Vote Now</a>
+          <a href="/accessibility.html" data-i18n="nav_access">Accessibility Features</a>
+          <a href="/faqs.html" data-i18n="nav_faqs">FAQs</a>
+          <a href="/contact.html" data-i18n="nav_contact">Help &amp; Contact</a>
+        </div>
+        <p class="footer-helpline" data-i18n="footer_helpline">National Voter Helpline: 1950 (Toll-Free)</p>
+        <p class="footer-note" data-i18n="footer_fictional">All candidates and parties shown are fictional.</p>
+      </div>
+    </footer>
+
+    <script src="/js/app.js"></script>
+  </body>
+</html>

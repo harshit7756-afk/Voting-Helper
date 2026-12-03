@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vote Now – Voter Verification | Voting Helper</title>
+    <meta name="description" content="Enter your 18-character Unique Disability ID (UDID) to verify eligibility and launch your automatically adapted ballot." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Kannada:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body data-page="verify">
+    <a href="#main-content" class="skip-link" data-i18n="skip_to_content">Skip to main content</a>
+    <div class="tricolour-bar" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container top-strip">
+        <div class="emblem-wrap">
+          <img
+            src="/assets/aistudio/image_b5590c39.png"
+            alt="State Emblem of India"
+            class="ashoka-emblem"
+          />
+        </div>
+        <div class="header-title-wrap">
+          <h1 class="site-title" data-i18n="site_header_title">Voting Helper – Accessible Voting for Every Indian Citizen</h1>
+        </div>
+        <div class="header-right">
+          <svg class="indian-flag" viewBox="0 0 90 60" role="img" aria-label="National Flag of India">
+            <rect width="90" height="20" y="0" fill="#FF9933" />
+            <rect width="90" height="20" y="20" fill="#FFFFFF" />
+            <rect width="90" height="20" y="40" fill="#138808" />
+            <circle cx="45" cy="30" r="7.5" fill="none" stroke="#000080" stroke-width="1.4" />
+            <circle cx="45" cy="30" r="1.5" fill="#000080" />
+          </svg>
+          <div class="lang-switcher" role="group" aria-label="Language selector">
+            <button type="button" class="lang-btn active-lang" data-set-lang="en">English</button>
+            <span aria-hidden="true">|</span>
+            <button type="button" class="lang-btn" data-set-lang="hi">हिन्दी</button>
+            <span aria-hidden="true">|</span>
+            <button type="button" class="lang-btn" data-set-lang="kn">ಕನ್ನಡ</button>
+          </div>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <div class="container nav-inner">
+          <ul class="nav-list">
+            <li><a href="/index.html" data-i18n="nav_home">Home</a></li>
+            <li><a href="/how-it-works.html" data-i18n="nav_how">How It Works</a></li>
+            <li><a href="/vote.html" class="active" aria-current="page" data-i18n="nav_vote">Vote Now</a></li>
+            <li><a href="/accessibility.html" data-i18n="nav_access">Accessibility Features</a></li>
+            <li><a href="/faqs.html" data-i18n="nav_faqs">FAQs</a></li>
+            <li><a href="/contact.html" data-i18n="nav_contact">Help &amp; Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="a11y-toolbar" role="region" aria-label="Accessibility tools">
+        <div class="container a11y-inner">
+          <span class="a11y-label" data-i18n="a11y_tools">Accessibility Tools:</span>
+          <div class="a11y-controls">
+            <button type="button" id="btn-font-dec" class="tool-btn" aria-label="Decrease text size">A-</button>
+            <button type="button" id="btn-font-reset" class="tool-btn" aria-label="Reset text size">A</button>
+            <button type="button" id="btn-font-inc" class="tool-btn" aria-label="Increase text size">A+</button>
+            <button type="button" id="btn-contrast" class="tool-btn" aria-pressed="false" data-i18n="btn_contrast">High Contrast</button>
+            <button type="button" id="btn-read-aloud" class="tool-btn tool-btn-primary" aria-pressed="false" data-i18n="btn_read_aloud">Read Aloud</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="container page-main">
+      <div class="verify-layout">
+        <!-- Verification Form -->
+        <section class="card-panel" aria-labelledby="verify-heading">
+          <h2 id="verify-heading" data-i18n="verify_title">Voter Verification</h2>
+          <p data-i18n="verify_intro">
+            Enter your 18-character Unique Disability ID (UDID) to verify your eligibility and automatically configure your accessible ballot.
+          </p>
+
+          <form method="POST" action="/cgi-bin/voting.cgi" class="verify-form">
+            <input type="hidden" name="action" value="verify" />
+            <input type="hidden" name="lang" value="en" class="lang-hidden-input" />
+
+            <label for="udid-input" class="form-label" data-i18n="udid_input_label">
+              Enter 18-character Unique Disability ID (UDID)
+            </label>
+            <p id="udid-hint" class="form-hint" data-i18n="udid_format_hint">
+              Format: 2 state letters + 16 digits (18 characters total, no spaces). Example: KA2919880045123401
+            </p>
+            <input
+              id="udid-input"
+              name="udid"
+              type="text"
+              maxlength="18"
+              minlength="18"
+              required
+              autocomplete="off"
+              aria-describedby="udid-hint"
+              class="udid-input"
+              placeholder="KA2919880045123401"
+            />
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-xl" data-i18n="btn_verify_udid">
+                Verify UDID &amp; Continue
+              </button>
+            </div>
+          </form>
+        </section>
+
+        <!-- Sample UDIDs -->
+        <aside class="card-panel" aria-labelledby="sample-heading">
+          <h3 id="sample-heading" data-i18n="sample_ids_title">Try a Sample UDID</h3>
+          <p class="form-hint" data-i18n="sample_ids_desc">
+            Select any sample ID below to fill the verification box and experience how the ballot adapts automatically.
+          </p>
+
+          <div class="sample-id-list">
+            <div class="sample-id-item">
+              <div class="sample-id-meta">
+                <span class="sample-id-code">KA2919880045123401</span>
+                <span class="sample-id-cat" data-i18n="sample_cat_visual">Visual Impairment / Blindness (Aarav Sharma)</span>
+              </div>
+              <button type="button" class="btn btn-secondary" data-sample-udid="KA2919880045123401" data-i18n="btn_use_sample">Use ID</button>
+            </div>
+
+            <div class="sample-id-item">
+              <div class="sample-id-meta">
+                <span class="sample-id-code">MH1419920078234502</span>
+                <span class="sample-id-cat" data-i18n="sample_cat_lowvision">Low Vision (Kavita Deshmukh)</span>
+              </div>
+              <button type="button" class="btn btn-secondary" data-sample-udid="MH1419920078234502" data-i18n="btn_use_sample">Use ID</button>
+            </div>
+
+            <div class="sample-id-item">
+              <div class="sample-id-meta">
+                <span class="sample-id-code">DL0719850032198703</span>
+                <span class="sample-id-cat" data-i18n="sample_cat_locomotor">Locomotor Disability (Suresh Verma)</span>
+              </div>
+              <button type="button" class="btn btn-secondary" data-sample-udid="DL0719850032198703" data-i18n="btn_use_sample">Use ID</button>
+            </div>
+
+            <div class="sample-id-item">
+              <div class="sample-id-meta">
+                <span class="sample-id-code">TN0919940065432104</span>
+                <span class="sample-id-cat" data-i18n="sample_cat_hearing">Hearing Impairment / Deaf (Divya Subramanian)</span>
+              </div>
+              <button type="button" class="btn btn-secondary" data-sample-udid="TN0919940065432104" data-i18n="btn_use_sample">Use ID</button>
+            </div>
+
+            <div class="sample-id-item">
+              <div class="sample-id-meta">
+                <span class="sample-id-code">KL0119970088112205</span>
+                <span class="sample-id-cat" data-i18n="sample_cat_cognitive">Cognitive / Intellectual Disability (Rohan Menon)</span>
+              </div>
+              <button type="button" class="btn btn-secondary" data-sample-udid="KL0119970088112205" data-i18n="btn_use_sample">Use ID</button>
+            </div>
+
+            <div class="sample-id-item">
+              <div class="sample-id-meta">
+                <span class="sample-id-code">UP3219900055998806</span>
+                <span class="sample-id-cat" data-i18n="sample_cat_speech">Speech Impairment (Neha Tiwari)</span>
+              </div>
+              <button type="button" class="btn btn-secondary" data-sample-udid="UP3219900055998806" data-i18n="btn_use_sample">Use ID</button>
+            </div>
+
+            <div class="sample-id-item">
+              <div class="sample-id-meta">
+                <span class="sample-id-code">GJ0519820011223307</span>
+                <span class="sample-id-cat" data-i18n="sample_cat_multiple">Multiple Disabilities: Visual + Locomotor (Prakash Patel)</span>
+              </div>
+              <button type="button" class="btn btn-secondary" data-sample-udid="GJ0519820011223307" data-i18n="btn_use_sample">Use ID</button>
+            </div>
+
+            <div class="sample-id-item">
+              <div class="sample-id-meta">
+                <span class="sample-id-code">WB1920110099445508</span>
+                <span class="sample-id-cat" data-i18n="sample_cat_ineligible">Not Eligible Sample (Arjun Sen)</span>
+              </div>
+              <button type="button" class="btn btn-secondary" data-sample-udid="WB1920110099445508" data-i18n="btn_use_sample">Use ID</button>
+            </div>
+
+            <div class="sample-id-item">
+              <div class="sample-id-meta">
+                <span class="sample-id-code">RJ1419790033776609</span>
+                <span class="sample-id-cat" data-i18n="sample_cat_voted">Already Voted Sample (Sunita Rathore)</span>
+              </div>
+              <button type="button" class="btn btn-secondary" data-sample-udid="RJ1419790033776609" data-i18n="btn_use_sample">Use ID</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-motto" data-i18n="footer_motto">Every citizen. Every vote. Every time.</p>
+        <div class="footer-links">
+          <a href="/index.html" data-i18n="nav_home">Home</a>
+          <a href="/how-it-works.html" data-i18n="nav_how">How It Works</a>
+          <a href="/vote.html" data-i18n="nav_vote">Vote Now</a>
+          <a href="/accessibility.html" data-i18n="nav_access">Accessibility Features</a>
+          <a href="/faqs.html" data-i18n="nav_faqs">FAQs</a>
+          <a href="/contact.html" data-i18n="nav_contact">Help &amp; Contact</a>
+        </div>
+        <p class="footer-helpline" data-i18n="footer_helpline">National Voter Helpline: 1950 (Toll-Free)</p>
+        <p class="footer-note" data-i18n="footer_fictional">All candidates and parties shown are fictional.</p>
+      </div>
+    </footer>
+
+    <script src="/js/app.js"></script>
+  </body>
+</html>

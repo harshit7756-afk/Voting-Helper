@@ -1,0 +1,5 @@
+1|lotus|/images/candidate1.jpg|Ananya Rao|Jan Seva Party|अनन्या राव|जन सेवा पार्टी|ಅನನ್ಯ ರಾವ್|ಜನ ಸೇವಾ ಪಾರ್ಟಿ
+2|wheel|/images/candidate2.jpg|Rajesh Kumar|Rashtriya Vikas Dal|राजेश कुमार|राष्ट्रीय विकास दल|ರಾಜೇಶ್ ಕುಮಾರ್|ರಾಷ್ಟ್ರೀಯ ವಿಕಾಸ್ ದಳ
+3|tree|/images/candidate3.jpg|Meera Nair|Samaj Kalyan Morcha|मीरा नायर|समाज कल्याण मोर्चा|ಮೀರಾ ನಾಯರ್|ಸಮಾಜ ಕಲ್ಯಾಣ ಮೋರ್ಚಾ
+4|star|/images/candidate4.jpg|Imran Sheikh|Nagrik Ekta Party|इमरान शेख|नागरिक एकता पार्टी|ಇಮ್ರಾನ್ ಶೇಖ್|ನಾಗರಿಕ್ ಏಕ್ತಾ ಪಾರ್ಟಿ
+5|sun|/images/candidate5.jpg|Lakshmi Gowda|Praja Shakti Sangh|लक्ष्मी गौड़ा|प्रजा शक्ति संघ|ಲಕ್ಷ್ಮಿ ಗೌಡ|ಪ್ರಜಾ ಶಕ್ತಿ ಸಂಘ
